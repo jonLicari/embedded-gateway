@@ -1,7 +1,16 @@
-# ADR 0001
+# ADR 0001 - Simulation-First Development
 
 ## Context
-Hardware slows iteration.
+
+Hardware availability slows development and limits automated testing.
 
 ## Decision
-Develop in simulation before deploying to hardware.
+
+Develop and validate the gateway in a simulated environment before targeting physical hardware.
+
+## Consequences
+
+* Faster iteration
+* Repeatable testing
+* Easier CI integration
+* Hardware becomes a deployment target rather than a development dependency
