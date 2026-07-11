@@ -6,39 +6,17 @@ The Embedded Gateway is designed around four core architectural principles:
 
 ### 1. Simulation-First Development
 
-All core functionality should be developed and validated in a simulated environment before deployment to physical hardware.
+Develop and validate core functionality in a simulated environment before deploying to physical hardware.
 
 ### 2. Hardware Independence
 
-Application logic should remain independent of hardware-specific implementations through well-defined abstraction layers.
+Separate application logic from hardware-specific implementations through abstraction layers.
 
 ### 3. Pluggable Components
 
 Devices, communication transports, and hardware backends should be interchangeable through common interfaces, enabling new implementations without modifying existing application logic.
 
 ### 4. Production-Oriented Engineering
-
-The project should follow professional software engineering practices, including automated testing, containerized development, continuous integration, and comprehensive documentation.
-
-# Architecture
-
-## Architectural Goals
-
-The Embedded Gateway is designed around four core architectural goals:
-
-### Simulation-First Development
-
-Develop and validate core functionality in a simulated environment before deploying to physical hardware.
-
-### Hardware Independence
-
-Separate application logic from hardware-specific implementations through abstraction layers.
-
-### Pluggable Components
-
-Allow devices, transports, and hardware backends to be added or replaced through common interfaces.
-
-### Production-Oriented Engineering
 
 Adopt professional engineering practices including automated testing, containerized development, continuous integration, and comprehensive documentation.
 
